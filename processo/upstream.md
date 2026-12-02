@@ -5,8 +5,8 @@
 
 ## Definição (acordada)
 
-- **Upstream:** descobrir *se existe* um problema que vale resolver e *qual*. Muita incerteza no início.
-- **Downstream:** com objetivo e problema claros, descobrir *qual a melhor solução* e validá-la antes do delivery.
+- **Upstream (macro):** descobrir *se existe* um problema que vale resolver e *qual*. Muita incerteza no início. **Termina num backlog priorizado e faseado de temas** — direções de solução em uma linha (ex.: "criar uma configuração no cadastro do investidor para personalizar a anexação de documentos"), não soluções detalhadas. Serve para saber **no que atuar e em que ordem**.
+- **Downstream (micro):** pega um tema do backlog e trata a proposta como **hipótese**: entende o problema no detalhe (tela, métricas, jornada daquela parte, entrevistas focadas), desenha a solução com o time e testa cedo. **Termina numa feature madura**, com margem de erro menor e menos ajustes. Ver `downstream.md`.
 - Ciclo: Discovery (upstream → downstream) → Delivery → Teste/aprendizado → repete.
 - Primeira etapa de qualquer projeto: **diagnosticar em que fase ele está.**
 

@@ -67,16 +67,24 @@ Exemplo:
 - **Esforço = pontos do scrum poker.**
 - Objetivo: **um cálculo justificável do que priorizar.**
 
-## 7. Saída
+## 7. Fases (dependências)
 
-**Backlog de produto.**
+- Se uma solução é boa mas **depende de outra ser feita antes**, ela vai para uma **fase seguinte**.
+- O **esforço dela é somado ao da fase anterior** (o custo real inclui o que a desbloqueia).
+- Ex. Liber: cadastro com modelo de processo → automação do capital desk → borderô em pacote → assinatura.
+
+## 8. Saída — fim do upstream
+
+**Backlog priorizado e faseado de temas.** Cada item é uma direção de solução em uma linha, não uma solução detalhada. Isso é ainda **upstream**: decide *no que atuar e em que ordem*. O detalhamento é do downstream.
 
 ## Lacunas (perguntar)
 
 - [ ] Ver no Figma: dinâmica da árvore, matriz, exemplos reais.
 - [ ] Formato exato da declaração de problema (ordem: problema, dor, usuários afetados?).
 - [ ] O decisor escolhe 3 ideias **por folha**, por galho ou no total?
-- [ ] Como os olhares de usabilidade e produto eram combinados num ranking só?
-- [ ] O impacto de produto entrava na fórmula da matriz, ou só a severidade?
+- [x] O impacto de produto entrava? **Sim, com grande peso no impacto.** A fórmula exata não é lembrada → **vamos desenhar uma nova.**
+- [ ] Definir a fórmula de impacto (usabilidade + produto, peso maior para produto) e as faixas de produto em 1–3.
+- [ ] Severidade: separar "e/ou" em dimensões (alcance, intensidade, atraso)? Como combinar?
+- [x] Onde termina o upstream? **No backlog priorizado e faseado de temas.**
+- Obs.: o relato mistura processos de vários projetos — a skill combina o melhor de cada um.
 - [ ] Valores numéricos da nota de solução (parcial/boa parte/total = 1/2/3?).
-- [ ] Onde termina o upstream e começa o downstream nessa sequência?
