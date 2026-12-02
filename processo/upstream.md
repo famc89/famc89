@@ -45,6 +45,17 @@
 3. Só com o processo automatizado **a assinatura passou a fazer sentido**.
 4. **Efeito colateral necessário:** mudar a criação de borderôs — assinatura por **pacote de títulos**, pois assinar um a um era inviável.
 
+### Usuários finais
+
+- Foram ouvidos **fornecedores e investidores**. Detestavam a plataforma (muito xingamento — "faz parte quando você é a cara da empresa").
+- A insatisfação externa confirmou o que o mapa interno mostrava.
+
+### Convencimento
+
+- Contato direto com o **diretor de produto**.
+- **Apresentação dos resultados do discovery** + **plano de ação por etapas** mostrando o caminho até a assinatura.
+- O reenquadramento foi apresentado como *o caminho para chegar ao que foi pedido*, não como recusa do pedido.
+
 ### Linha de base (medida no discovery)
 
 - O documento por etapa tinha campo de **tempo**.
@@ -68,6 +79,8 @@
 - **Uma solução puxa outras.** Mudar uma etapa pode exigir mudar outras (ex.: borderô em pacote).
 - **Medir o resultado em termos de negócio** (horas, custo, pessoas, tempo de ciclo).
 - **Medir a linha de base durante o discovery.** Cronometrar as etapas com quem executa; é o que permite provar o resultado depois.
+- **Ouvir os dois lados: quem opera e quem é atendido.** A dor externa confirma (ou contradiz) o mapa interno. Aguentar as críticas faz parte.
+- **Entregar o reenquadramento como um caminho até o pedido original.** Resultados do discovery + plano por etapas que termina no que foi pedido. Ninguém ouve "não"; ouve "assim chegamos lá".
 - **Procurar conhecimento concentrado em pessoas.** "Só fulano sabe fazer isso" é um risco operacional e uma oportunidade: levar o conhecimento para o sistema.
 
 - **Mapear o processo inteiro é essencial.** O objetivo é adquirir *e compartilhar* o máximo de entendimento: fluxo, etapas, atritos, gargalos.
@@ -83,7 +96,7 @@
 
 - [x] O mapeamento mudou o pedido original? **Sim — a causa estava no cadastro.**
 - [x] Resultado? **~R$ 300 mil/ano, processo mais rápido, menos gente.**
-- [ ] Como a solução foi vendida/aprovada internamente (o pedido era outro)?
-- [ ] Houve contato com o usuário final (fornecedores/investidores)?
+- [x] Como foi aprovado? **Apresentação ao diretor de produto + plano de ação por etapas até a assinatura.**
+- [x] Usuário final? **Sim, fornecedores e investidores — detestavam a plataforma.**
 - [x] Como a economia foi medida? **Cronometragem das operações pelo capital desk durante o discovery.**
 - [ ] Quanto tempo levou, quem participou?
