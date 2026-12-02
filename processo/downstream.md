@@ -69,7 +69,11 @@ Em contexto top-down (objetivo imposto), a skill não discute o objetivo: o trab
 ## Lacunas (perguntar)
 
 - [ ] Validar o formato de objetivo proposto.
-- [ ] Quem participava da matriz CSD?
+- [x] Quem participa da matriz CSD? **Idealmente o time todo** — quanto mais contextos e visões, melhor a matriz. Às vezes é inviável (ex.: BB); aí é **julgamento do designer** decidir quem chamar e como compensar.
+
+## Princípio: onde a skill para e o designer decide
+
+A skill propõe, estrutura e calcula. **Decisões que dependem de contexto (quem envolver, quando abrir mão do ideal, o que o ambiente político permite) ficam com o designer.** A skill deve sinalizar esses pontos explicitamente em vez de decidir sozinha.
 
 - [ ] Caso Banco do Brasil.
 - [ ] Como o teste de usabilidade era feito (quantos usuários, roteiro, critérios de sucesso)?
