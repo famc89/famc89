@@ -27,7 +27,33 @@
 - **Testar cedo**, ainda em wireframe.
 - **Velocidade importa.** O discovery foi permitido porque a assertividade gera economia e, no longo prazo, reduz prazo (menos retrabalho e menos soluções inócuas). Demorar demais quebra esse argumento — por isso pular a média fidelidade.
 
+## Processo de criação de discoveries (caso Banco do Brasil — relato inicial)
+
+1. **Entendimento do problema.**
+2. **Um grande objetivo.**
+3. **Perguntas de discovery** derivadas do objetivo.
+4. **Matriz CSD** (Certezas, Suposições, Dúvidas) a partir das perguntas.
+   - **Certeza** → vira documentação.
+   - **Suposição / dúvida** → vira **hipótese**.
+5. **Cada hipótese ganha:** forma de validar + **métrica de sucesso**.
+6. **Cada teste é encaixado numa etapa do double diamond** → sabe-se o que fazer, quando, quais hipóteses testar e como validar/invalidar.
+
+Exemplo:
+
+| Campo | Conteúdo |
+|---|---|
+| Dúvida | Qual a idade média do nosso usuário? |
+| Hipótese | Nosso usuário tem entre 20 e 40 anos. |
+| Teste | Entrevista com usuários / análise dos usuários cadastrados. |
+| Métrica de sucesso | Validada se X% dos usuários estiverem nessa faixa. |
+
+Princípio: **o plano do discovery é um plano de hipóteses.** Cada atividade existe para validar ou invalidar algo — nada é feito "porque sempre se faz".
+
 ## Lacunas (perguntar)
+
+- [ ] BB: como era o objetivo (formato)? Quem participava da matriz CSD?
+- [ ] BB: como se decidia em qual etapa do double diamond cada teste entrava?
+- [ ] BB: o que acontecia quando uma hipótese era invalidada?
 
 - [ ] Caso Banco do Brasil.
 - [ ] Como o teste de usabilidade era feito (quantos usuários, roteiro, critérios de sucesso)?
