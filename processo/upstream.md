@@ -100,3 +100,7 @@
 - [x] Usuário final? **Sim, fornecedores e investidores — detestavam a plataforma.**
 - [x] Como a economia foi medida? **Cronometragem das operações pelo capital desk durante o discovery.**
 - [ ] Quanto tempo levou, quem participou?
+
+## Próximas etapas
+
+Ver `priorizacao-e-ideacao.md`: ranqueamento de problemas, árvore de ideação, votação, matriz esforço × impacto e backlog.
