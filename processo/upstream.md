@@ -45,8 +45,16 @@
 3. Só com o processo automatizado **a assinatura passou a fazer sentido**.
 4. **Efeito colateral necessário:** mudar a criação de borderôs — assinatura por **pacote de títulos**, pois assinar um a um era inviável.
 
+### Linha de base (medida no discovery)
+
+- O documento por etapa tinha campo de **tempo**.
+- O capital desk **cronometrou cada operação**: 15 a 30 min, variando por investidor.
+- **Risco de conhecimento concentrado:** cada operador era especialista em certos investidores e não sabia operar os outros. Férias ou demissão travavam o processo.
+
 ### Resultado
 
+- Operações de 15–30 min passaram a ser **instantâneas e padronizadas** — o sistema faz a customização, não o operador.
+- Fim da dependência de quem "sabe operar" cada investidor.
 - Tempo de processo caiu consideravelmente.
 - Menos pessoas necessárias na operação.
 - **Economia de ~R$ 300 mil/ano em folha** (custo das horas envolvidas).
@@ -59,6 +67,8 @@
 - **Mapear as variações, não só o caminho feliz.** Tipos de ator/cliente diferentes = processos diferentes.
 - **Uma solução puxa outras.** Mudar uma etapa pode exigir mudar outras (ex.: borderô em pacote).
 - **Medir o resultado em termos de negócio** (horas, custo, pessoas, tempo de ciclo).
+- **Medir a linha de base durante o discovery.** Cronometrar as etapas com quem executa; é o que permite provar o resultado depois.
+- **Procurar conhecimento concentrado em pessoas.** "Só fulano sabe fazer isso" é um risco operacional e uma oportunidade: levar o conhecimento para o sistema.
 
 - **Mapear o processo inteiro é essencial.** O objetivo é adquirir *e compartilhar* o máximo de entendimento: fluxo, etapas, atritos, gargalos.
 - **Validar o mapa com quem vive o processo.** O primeiro entendimento quase sempre está um pouco errado.
@@ -75,5 +85,5 @@
 - [x] Resultado? **~R$ 300 mil/ano, processo mais rápido, menos gente.**
 - [ ] Como a solução foi vendida/aprovada internamente (o pedido era outro)?
 - [ ] Houve contato com o usuário final (fornecedores/investidores)?
-- [ ] Como a economia foi medida (antes x depois)?
+- [x] Como a economia foi medida? **Cronometragem das operações pelo capital desk durante o discovery.**
 - [ ] Quanto tempo levou, quem participou?
