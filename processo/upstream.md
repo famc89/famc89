@@ -31,7 +31,34 @@
 5. **Validação do mapa com os entrevistados** — ajustes onde o entendimento inicial divergia.
 6. **Perspectiva do usuário** (ideal): entrevistas, métricas, Hotjar, dados de acesso.
 
+### O que o mapeamento revelou
+
+- A assinatura era a **última etapa** de um processo longo: cadastro → operação → assinatura.
+- **Automação falsa:** a pessoa de capital desk operava a plataforma *se passando pelo fornecedor*. Parecia automatizado, mas era "um macaco girando a manivela". Trocas de e-mail, acionamento da secretaria por WhatsApp etc.
+- **Variações do processo:** cada tipo de investidor (às vezes cada investidor) tinha um processo próprio, exigindo documentos diferentes.
+- **Causa raiz:** o sistema não conhecia o *modelo de processo* de cada investidor. Isso estava no cadastro, não na assinatura.
+
+### Reenquadramento e solução
+
+1. **Cadastro passa a registrar o modelo de processo** do investidor (etapas, documentos necessários).
+2. Com isso, **o sistema executa o que era feito manualmente** pelo capital desk.
+3. Só com o processo automatizado **a assinatura passou a fazer sentido**.
+4. **Efeito colateral necessário:** mudar a criação de borderôs — assinatura por **pacote de títulos**, pois assinar um a um era inviável.
+
+### Resultado
+
+- Tempo de processo caiu consideravelmente.
+- Menos pessoas necessárias na operação.
+- **Economia de ~R$ 300 mil/ano em folha** (custo das horas envolvidas).
+
 ### Princípios que aparecem
+
+- **O pedido é uma hipótese, não uma ordem.** "Crie uma feature" era uma solução; o problema real estava antes, no processo.
+- **O ponto pedido costuma ser o fim da cadeia ou o sintoma.** Rastrear para trás até a causa raiz.
+- **Caçar trabalho manual escondido** — o que parece automático e é feito por gente.
+- **Mapear as variações, não só o caminho feliz.** Tipos de ator/cliente diferentes = processos diferentes.
+- **Uma solução puxa outras.** Mudar uma etapa pode exigir mudar outras (ex.: borderô em pacote).
+- **Medir o resultado em termos de negócio** (horas, custo, pessoas, tempo de ciclo).
 
 - **Mapear o processo inteiro é essencial.** O objetivo é adquirir *e compartilhar* o máximo de entendimento: fluxo, etapas, atritos, gargalos.
 - **Validar o mapa com quem vive o processo.** O primeiro entendimento quase sempre está um pouco errado.
@@ -44,8 +71,9 @@
 
 ### Lacunas (perguntar)
 
-- [ ] O mapeamento mudou o pedido original ("criar uma feature")?
-- [ ] Como se foi do mapa para a escolha do problema? Critérios de priorização?
-- [ ] Houve contato com o usuário final (cedentes/fornecedores) nesse caso?
-- [ ] Qual foi o resultado e o que fez disso um sucesso?
+- [x] O mapeamento mudou o pedido original? **Sim — a causa estava no cadastro.**
+- [x] Resultado? **~R$ 300 mil/ano, processo mais rápido, menos gente.**
+- [ ] Como a solução foi vendida/aprovada internamente (o pedido era outro)?
+- [ ] Houve contato com o usuário final (fornecedores/investidores)?
+- [ ] Como a economia foi medida (antes x depois)?
 - [ ] Quanto tempo levou, quem participou?
